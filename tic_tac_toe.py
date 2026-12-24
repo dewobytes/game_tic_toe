@@ -45,7 +45,7 @@ class TicTacToe:
         ).pack(pady=18)
 
         tk.Label(
-            root, text="Dua pemain • X mulai terlebih dahulu",
+            root, text="Dua pemain • X mulai duluan",
             font=("Arial", 9), bg="#f5f5f5", fg="#888888"
         ).pack(pady=(0, 14))
 
@@ -69,7 +69,7 @@ class TicTacToe:
             return
 
         if all(self.board):
-            self.status.config(text="Seri!")
+            self.status.config(text="Seimbang!")
             self.game_over = True
             return
 
