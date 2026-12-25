@@ -4,7 +4,7 @@ from tkinter import messagebox
 class TicTacToe:
     def __init__(self, root):
         self.root = root
-        self.root.title("Tic Tac Toe")
+        self.root.title("Silang, Bulat")
         self.root.resizable(False, False)
         self.root.configure(bg="#f5f5f5")
 
@@ -14,7 +14,7 @@ class TicTacToe:
         self.buttons = []
 
         tk.Label(
-            root, text="TIC TAC TOE", font=("Arial", 20, "bold"),
+            root, text="Silang, Bulat", font=("Arial", 20, "bold"),
             bg="#f5f5f5", fg="#222222"
         ).pack(pady=(20, 4))
 
@@ -69,7 +69,7 @@ class TicTacToe:
             return
 
         if all(self.board):
-            self.status.config(text="Seimbang!")
+            self.status.config(text=" seimbang!")
             self.game_over = True
             return
 
